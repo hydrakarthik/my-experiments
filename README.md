@@ -1,7 +1,7 @@
 # 📘 Portfolio Documentation
 
 **Project Name:** Personal Portfolio – Karthik (Hydra)
-**Type:** Static Web Portfolio with 3D Background
+**Type:** Static Web Portfolio with 3D Backgroundd
 **Tech Stack:** HTML, CSS, JavaScript, Three.js
 
 ---
